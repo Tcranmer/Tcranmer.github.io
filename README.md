@@ -1,28 +1,16 @@
-<style>
- @media (perfers-color-scheme: light) {
-  body {
-    background-image: url('./dark-mode.png');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-      background-color: #000000;
-      color: black;
-  }
- }
- @media (prefers-color-scheme: dark) {
-  body {
-      background-image: url('./dark-mode.png');
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-      background-color: #000000;
-      color: black;
-  }
- }
-  
-</style>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="./dark-mode.png">
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="./light-mode.png">
+
+  <img
+    alt="Thomas's GitHub"
+    src="./light-mode.png">
+</picture>
 
 <b>Code Review Link</b>
 
