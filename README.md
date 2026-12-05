@@ -1,6 +1,6 @@
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="./dark-mode.png">
- <source media="(prefers-color-scheme: light)" srcset="YOUR-LIGHTMODE-IMAGE">
+ <source media="(prefers-color-scheme: light)" srcset="./dark-mode.png">
  <img alt="Thomas's GitHub!" src="./dark-mode.png">
 </picture>
 
