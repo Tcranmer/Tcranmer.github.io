@@ -14,8 +14,8 @@
 
 <b>Code Review Link</b>
 
-https://youtu.be/0u2yS6wV_eE
+If you wish to view the code review: [This Link will help you](https://youtu.be/0u2yS6wV_eE)
 
 <b>Enhancement 3 Repository:</b>
 
-https://github.com/Tcranmer/CS-465/tree/enhancement3
+All files for the enhancement can be found [here](https://github.com/Tcranmer/CS-465/tree/enhancement3)
