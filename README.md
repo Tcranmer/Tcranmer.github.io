@@ -9,7 +9,7 @@
 
   <img
     alt="Thomas's GitHub"
-    src="./light-mode.png">
+    src="./dark-mode.png">
 </picture>
 
 <b>Code Review Link</b>
