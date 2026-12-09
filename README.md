@@ -25,6 +25,7 @@ Before these enhancements, I designed a 20 minute code review full with voice ac
 If you wish to view the code review: [This Link will help you](https://youtu.be/0u2yS6wV_eE)
 
 <b>Enhancement 1: The Deadly Text Adventure Game</b>
+<img alt="Text Based Adventure!" src="./text-based-adventure-example.png">
 
 First we have our text based python game. This was a small game I had to design from scratch for a software design class, it’s simple in its approach, but with added random elements to increase the difficulty in the game. The goal is to acquire each of the 6 items, trying your best to blindly go through the map with the only knowledge of what direction you can go to. Once each item is in hand, you go to the boss room, hoping not to run into any poison traps along the way, and win the game. Now each item is randomized every time you start the game, and each poison trap is randomized as well, there is also a potion that if you can find it before 2 poison traps, you will survive the game. The random element is done through the dedicated python random library, and each item is randomized in an array. The map is made as a dictionary, and each display is 1 of the rooms you are in on that dictionary. Originally the game was hard-coded and set with each item being dedicated to a room and no algorithmic element was present, each game played the exact same. The Enhancement was of the algorithmic, random design implemented.
 
