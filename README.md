@@ -29,7 +29,7 @@ If you wish to view the code review: [This Link will help you](https://youtu.be/
 
 First we have our text based python game. This was a small game I had to design from scratch for a software design class, it’s simple in its approach, but with added random elements to increase the difficulty in the game. The goal is to acquire each of the 6 items, trying your best to blindly go through the map with the only knowledge of what direction you can go to. Once each item is in hand, you go to the boss room, hoping not to run into any poison traps along the way, and win the game. Now each item is randomized every time you start the game, and each poison trap is randomized as well, there is also a potion that if you can find it before 2 poison traps, you will survive the game. The random element is done through the dedicated python random library, and each item is randomized in an array. The map is made as a dictionary, and each display is 1 of the rooms you are in on that dictionary. Originally the game was hard-coded and set with each item being dedicated to a room and no algorithmic element was present, each game played the exact same. The Enhancement was of the algorithmic, random design implemented.
 
-The folder for this enhancement is found[here](https://github.com/Tcranmer/Tcranmer.github.io/tree/main/enhancements/enhancement1)
+The folder for this enhancement is found[here](https://github.com/Tcranmer/Tcranmer.github.io/tree/main/enhancements/enhancement1)\
 There's also a nice narrative in the folder too, if you would like to read more about the file.
 
 <b>Enhancement 2: Vector Sorting Complexities</b>\
@@ -37,7 +37,7 @@ There's also a nice narrative in the folder too, if you would like to read more 
 
 Second, we have a simpler 1 but it explores the complexities of Vector sorting algorithms and how each fare when utilized with large data sets. Originally made for CS 300 to explore Data Structures and Algorithms, this file takes in an excel CSV file with a whole bunch of bids, and depending on which sorting algorithm the user desires, will sort them alphabetically by title and tell you how long it took to sort the bids. Most of this project was provided to me from the csv file, to the parser provided, but everything else from the sorting algorithms to the partition that supports and any supporting functions to help the sorting algorithms were designed by me. Originally only 2 sorting methods were provided, a selection and quick sort, I took it a step further and included harder sorting complexities of bubble and merge sorting to give more of a comparison in time complexities between the various ways to sort data.
 
-The folder for this enhancement is found [here](https://github.com/Tcranmer/Tcranmer.github.io/tree/main/enhancements/enhancement2)
+The folder for this enhancement is found [here](https://github.com/Tcranmer/Tcranmer.github.io/tree/main/enhancements/enhancement2)\
 Like enhancement 1, a narrative is included to learn more about the project.
 
 <b>Enhancement 3: Customers Can Now Log In to Travlr Getaways!</b>
@@ -47,7 +47,7 @@ Lastly, our database inclusion. Travlr Getaways, the fictional travel agency, re
 
 <u>Enhancement 3 Repository:</u>
 
-All files for the enhancement can be found [here](https://github.com/Tcranmer/CS-465/tree/enhancement3)
+All files for the enhancement can be found [here](https://github.com/Tcranmer/CS-465/tree/enhancement3)\
 But wait! A narrative for enhancement 3 can be found [here](https://github.com/Tcranmer/Tcranmer.github.io/tree/main/enhancements/enhancement3)
 
 Thank you for viewing my ePortfolio, and I hope to see you again!
